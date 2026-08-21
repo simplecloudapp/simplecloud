@@ -1,4 +1,0 @@
-group-id: app.simplecloud.droplet.metrics
-files:
-  - artifact: metrics-runtime
-    output-file: ../metrics/metrics-runtime.jar

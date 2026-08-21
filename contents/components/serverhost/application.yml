@@ -1,4 +1,0 @@
-group-id: app.simplecloud.droplet.serverhost
-files:
-  - artifact: serverhost-runtime
-    output-file: ../serverhost/serverhost-runtime.jar

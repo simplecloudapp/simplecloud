@@ -1,8 +1,0 @@
-components: []
-
-bundles:
-  - name: bundle
-    components: []
-    contents:
-      - source: contents
-        destination: /

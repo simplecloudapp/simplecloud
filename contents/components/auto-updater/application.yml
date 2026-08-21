@@ -1,4 +1,0 @@
-group-id: app.simplecloud.auto-updater
-files:
-  - artifact: auto-updater
-    output-file: ../auto-updater/auto-updater.jar

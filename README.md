@@ -1,64 +1,45 @@
-# v3 Releases
+<p align="center">
+  <img src="https://github.com/simplecloudapp/branding/blob/main/images/header.png?raw=true" alt="SimpleCloud logo and brand artwork">
+</p>
 
-![Banner][banner]
+<h1 align="center">SimpleCloud</h1>
 
-<div align="center">
-  
-  [![Modrinth][badge-modrinth]][modrinth]
-  [![License][badge-license]][license]
-  <br>
+<p align="center">
+  Run and manage your Minecraft server network from one dashboard or the SimpleCloud CLI.
+</p>
 
-  [![Discord][badge-discord]][social-discord]
-  [![Follow @simplecloudapp][badge-x]][social-x]
-  [![Follow @simplecloudapp][badge-bluesky]][social-bluesky]
-  [![Follow @simplecloudapp][badge-youtube]][social-youtube]
-  <br>
+<p align="center">
+  <a href="https://dash.simplecloud.app">Dashboard</a> ·
+  <a href="https://docs.simplecloud.app">Documentation</a> ·
+  <a href="https://discord.simplecloud.app">Discord</a> ·
+  <a href="https://github.com/simplecloudapp/simplecloud/issues/new">Open an issue</a>
+</p>
 
-  [Report a Bug][issue-bug-report]
-  ·
-  [Request a Feature][issue-feature-request]
-  <br>
+## What is SimpleCloud?
 
-🌟 Give us a star — your support means the world to us!
-</div>
-<br>
+SimpleCloud helps you set up and manage a Minecraft server network. It runs your servers across one or more machines and gives you a web dashboard and the `sc` command for day-to-day management.
 
-The v3 Releases repository serves as the central distribution point for SimpleCloud v3 components and bundles. It provides automated builds and releases of all SimpleCloud v3 components, making deployment and updates seamless.
+SimpleCloud is an open-source project built by Minecraft enthusiasts in their free time.
 
-## Purpose
+## Get started
 
-- [x] **Automated Component Distribution**: Automatically builds and distributes all SimpleCloud v3 components from their respective repositories
-- [x] **Bundle Creation**: Creates preconfigured bundles containing all necessary components for different deployment scenarios
-- [x] **Version Management**: Maintains consistent versioning across all components and bundles
-- [x] **Release Automation**: Automatically creates GitHub releases with all necessary artifacts
-- [x] **Component Integration**: Ensures compatibility between different SimpleCloud components
-- [x] **Deployment Ready**: Provides ready-to-use bundles for various deployment scenarios
+Open the [SimpleCloud Dashboard](https://dash.simplecloud.app) and sign in. The setup wizard gives you the command that installs SimpleCloud on your first machine and connects it to your network.
 
-## Contributing
-Contributions to SimpleCloud are welcome and highly appreciated. However, before you jump right into it, we would like you to read our [Contribution Guide][docs-contribute].
+Follow the [installation guide](https://docs.simplecloud.app/en/manual/setup/installation) to connect your first machine and create your first server.
+
+## Choose how your servers work
+
+- A **server group** creates replaceable servers from shared settings and files. Use groups for proxies, lobbies, and game modes that may need multiple identical servers or automatic scaling.
+- A **persistent server** is one named server that keeps its own world and files. Use it for a long-running server such as an SMP or build server.
+
+Read more about [server groups](https://docs.simplecloud.app/en/manual/setup/server-groups), [persistent servers](https://docs.simplecloud.app/en/manual/setup/persistent-servers), the [dashboard](https://docs.simplecloud.app/en/manual/setup/dashboard), and the [CLI](https://docs.simplecloud.app/en/manual/introduction/architecture/cli).
+
+## Report a problem or request a change
+
+This repository is SimpleCloud's project-wide issue tracker. [Open an issue](https://github.com/simplecloudapp/simplecloud/issues/new) for bugs, feature requests, and work that spans several SimpleCloud components. You do not need to know which component owns the problem before reporting it.
+
+Search the [existing issues](https://github.com/simplecloudapp/simplecloud/issues) first. For setup help and general questions, ask in the [SimpleCloud Discord](https://discord.simplecloud.app).
 
 ## License
-This repository is licensed under [Apache 2.0][license].
 
-<!-- LINK GROUP -->
-[banner]: https://raw.githubusercontent.com/simplecloudapp/branding/refs/heads/main/readme/banner/releases.png
-[issue-bug-report]: https://github.com/simplecloudapp/v3-releases/issues/new?labels=bug&projects=template=01_BUG-REPORT.yml&title=%5BBUG%5D+%3Ctitle%3E
-[issue-feature-request]: https://github.com/simplecloudapp/v3-releases/discussions/new?category=ideas
-[docs-thisproject]: https://docs.simplecloud.app/v3
-[docs-contribute]: https://docs.simplecloud.app/contribute
-
-[license]: https://opensource.org/licenses/Apache-2.0
-
-[modrinth]: https://modrinth.com/organization/simplecloud
-
-[social-x]: https://x.com/simplecloudapp
-[social-bluesky]: https://bsky.app/profile/simplecloud.app
-[social-youtube]: https://www.youtube.com/@thesimplecloud9075
-[social-discord]: https://discord.simplecloud.app
-
-[badge-modrinth]: https://img.shields.io/badge/modrinth-18181b.svg?style=flat-square&logo=modrinth
-[badge-license]: https://img.shields.io/badge/apache%202.0-blue.svg?style=flat-square&label=license&labelColor=18181b&style=flat-square&color=e11d48
-[badge-discord]: https://img.shields.io/badge/Community_Discord-d95652.svg?style=flat-square&logo=discord&color=27272a
-[badge-x]: https://img.shields.io/badge/Follow_@simplecloudapp-d95652.svg?style=flat-square&logo=x&color=27272a
-[badge-bluesky]: https://img.shields.io/badge/Follow_@simplecloud.app-d95652.svg?style=flat-square&logo=bluesky&color=27272a
-[badge-youtube]: https://img.shields.io/badge/youtube-d95652.svg?style=flat-square&logo=youtube&color=27272a
+SimpleCloud is licensed under the [Apache License 2.0](LICENSE).
