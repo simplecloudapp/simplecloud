@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://dash.simplecloud.app">Dashboard</a> ·
-  <a href="https://docs.simplecloud.app">Documentation</a> ·
+  <a href="https://simplecloud.app/docs">Documentation</a> ·
   <a href="https://discord.simplecloud.app">Discord</a> ·
   <a href="https://github.com/simplecloudapp/simplecloud/issues/new">Open an issue</a>
 </p>
@@ -25,14 +25,14 @@ SimpleCloud is an open-source project built by Minecraft enthusiasts in their fr
 
 Open the [SimpleCloud Dashboard](https://dash.simplecloud.app) and sign in. The setup wizard gives you the command that installs SimpleCloud on your first machine and connects it to your network.
 
-Follow the [installation guide](https://docs.simplecloud.app/en/manual/setup/installation) to connect your first machine and create your first server.
+Follow the [installation guide](https://simplecloud.app/docs/en/manual/setup/installation) to connect your first machine and create your first server.
 
 ## Choose how your servers work
 
 - A **server group** creates replaceable servers from shared settings and files. Use groups for proxies, lobbies, and game modes that may need multiple identical servers or automatic scaling.
 - A **persistent server** is one named server that keeps its own world and files. Use it for a long-running server such as an SMP or build server.
 
-Read more about [server groups](https://docs.simplecloud.app/en/manual/setup/server-groups), [persistent servers](https://docs.simplecloud.app/en/manual/setup/persistent-servers), the [dashboard](https://docs.simplecloud.app/en/manual/setup/dashboard), and the [CLI](https://docs.simplecloud.app/en/manual/introduction/architecture/cli).
+Read more about [server groups](https://simplecloud.app/docs/en/manual/setup/server-groups), [persistent servers](https://simplecloud.app/docs/en/manual/setup/persistent-servers), the [dashboard](https://simplecloud.app/docs/en/manual/setup/dashboard), and the [CLI](https://simplecloud.app/docs/en/manual/introduction/architecture/cli).
 
 ## Report a problem or request a change
 
