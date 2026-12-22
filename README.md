@@ -19,7 +19,7 @@
 
 SimpleCloud helps you set up and manage a Minecraft server network. It runs your servers across one or more machines and gives you a web dashboard and the `sc` command for day-to-day management.
 
-SimpleCloud is an open-source project built by Minecraft enthusiasts in their free time.
+SimpleCloud is free and built by Minecraft enthusiasts in their free time. The plugins, the Cloud API, and the plugin API are open source.
 
 ## Get started
 
@@ -42,4 +42,4 @@ Search the [existing issues](https://github.com/simplecloudapp/simplecloud/issue
 
 ## License
 
-SimpleCloud is licensed under the [Apache License 2.0](LICENSE).
+This repository is licensed under the [Apache License 2.0](LICENSE).
