@@ -21,6 +21,8 @@ SimpleCloud helps you set up and manage a Minecraft server network. It runs your
 
 SimpleCloud is free and built by Minecraft enthusiasts in their free time. The plugins, the Cloud API, and the plugin API are open source. You can also read the source code of the [controller](https://github.com/simplecloudapp/controller) and the [serverhost](https://github.com/simplecloudapp/serverhost).
 
+You can use our hosted version or [run all of SimpleCloud on your own machines](https://simplecloud.app/docs/en/manual/setup/self-hosting) with Docker Compose, including the dashboard.
+
 ## Get started
 
 Open the [SimpleCloud Dashboard](https://dash.simplecloud.app) and sign in. The setup wizard gives you the command that installs SimpleCloud on your first machine and connects it to your network.
